@@ -4,8 +4,7 @@ The thread of control is initiated by the client (Web Client(Browser) Desktop, o
 
 Architecture
 ---
-![Application Architecture] (https://github.com/EiffelWebFramework/ewf_examples/blob/master/app/doc/ewf_app_architecture.png "Application arhitecture")
-
+![Application Architecture](https://github.com/EiffelWebFramework/ewf_examples/blob/master/app/doc/ewf_app_architecture.png)
 
 Control Flow
 ---
